@@ -1,0 +1,286 @@
+<html>
+<head>
+    <title>Customer Feedback Form</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e3f2fd;
+            padding: 10pxpx;
+            margin: 0;
+        }
+        .container{
+            max-width: 600px;
+            margin: auto;
+            background-color:white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #90a4ae;
+        }
+
+        h2{
+            color: #1565c0;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        p{
+            color: #546e7a;
+            font-size: 16px;
+        }
+        
+        label{
+            display: inline-block;
+            margin-top: 18px;
+            color: #283593;
+            font-weight: bold;
+            font-size: 16px;
+
+        }
+       
+
+        input[type="text"],input[type="tel"],input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px soild #90caf9;
+            box-sizing: border-box;
+            color: #212121;
+            font-size: 15px;
+
+        }
+        input::placeholder{
+            color: #9e9e9e;
+        }
+        input:focus,
+        select:focus,
+        textarea:focus{
+            outline:none;
+            border:2px solid #1976d2;
+        }
+
+        select{
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border:1px soild red ;
+            border-radius: 6px;
+            background-color: white;
+            color: #1565c0;
+            font-size: 15px;
+        }
+        .option{
+            margin-top: 12px;
+            color: #37474f;
+            font-size: 15px;
+        }
+
+        input [type="radio"],
+        input [type="checkbox"]{
+            accent-color: #1565c0;
+            cursor: pointer;
+        }
+
+        textarea {
+            width: 100%;
+            height: 180px;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px soil\ #90caf9;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            color: #212121;
+            resize: vertical;
+        }
+
+        textarea::placeholder{
+            color:#9e9e9e9e;
+
+        }
+        #wordCount{
+            color:#1976d2;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .submit{
+            background-color: blue;
+            color:white;
+            padding: 13px 25px;
+            border:none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .reset{
+            background-color:red;
+            color:white;
+            padding: 13px 25px;
+            border:none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover{
+            opasity:0.8;
+        }
+        footer{
+            background-color: blanchedalmond;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Customer Feedback Form</h2>
+        <p>Please compleate the form below</p>
+        <form id="feedbackForm">
+            <label>Full Name</label><br>
+            <input type="text"
+            placeholder="Enter your name"><br>
+            <label>Telephone Number</label><br>
+            <input type="tel"
+            placeholder="Enter Telephone Number"
+            required><br>
+            <label>Email Address</label><br>
+            <input type="email"
+            placeholder="Enter your email"
+            required><br><br>
+            
+            <div class="gender-row">
+            <label> Gender</label><br>
+
+            
+                
+            <input type="radio"
+            name="gender"
+            value="Male"
+            required>
+                <span>Male</span>
+            <input type="radio"
+            name="gender"
+            value="Female"
+            required>
+                <span>Female</span>
+        </div>
+        
+
+            <label >District</label>
+            <select name="district" required>
+                <option value="">Select District</option>
+                <option >Badulla</option>
+                <option >Colombo</option>
+                <option >Gampaha</option>
+                <option >Kaluthara</option>
+                <option >Kandy</option>
+                <option >Matale</option>
+                <option >Nuwara Eliya</option>
+                <option >Galle</option>
+                <option >Matara</option>
+                <option >Hambanthota</option>
+                <option >Jafana</option>
+                <option >Kilinochchi</option>
+                <option >Manner</option>
+                <option >Vavniya</option>
+                <option >Mullaitivu</option>
+                <option >Batticaloa</option>
+                <option >Ampara</option>
+                <option >Trincomalee</option>
+                <option >Kurunegala</option>
+                <option >Pattalam</option>
+                <option >Anuradhapura</option>
+                <option >Polonnaruwa</option>
+                <option >Monaragala</option>
+                <option >Patnapura</option>
+                <option >Kegalle</option>
+            </select>
+
+            <label >How satisfied are you with our servise?</label>
+            <div class="option">
+                <input type="radio"
+                name="satisfaction"
+                value="Excellent"
+                id="excellent"
+                required>
+                <label for="excellent">Excellent</label><br>
+
+                <input type="radio"
+                name="satisfaction"
+                value="Good"
+                id="good"
+                required>
+                
+                <label for="good">Good</label><br>
+
+                
+                <input type="radio"
+                name="satisfaction"
+                value="Average"
+                id="average"
+                required>
+                
+                <label for="average">Average</label><br>
+
+                
+                <input type="radio"
+                name="satisfaction"
+                value="Poor"
+                id="poor"
+                required>
+                
+                <label for="poor">Poor</label><br>
+
+                
+                <input type="radio"
+                name="satisfaction"
+                value="Very Poor"
+                id="very poor"
+                required>
+                
+                <label for="very poor">Very Poor</label><br><br>
+            </div>
+            <label>Feedback</label><br>
+            <textarea name="feedback" id="feedback" placeholder="Enter your feedback (200-300 words)" required></textarea>
+            <p id="wordCount">Word Count:0/300</p>
+
+            <label >Services</label><br><br>
+            
+            <div class="option">
+            <input type="checkbox"
+            name="services"
+            value="Graphic Design">
+            <label >Graphic Design</label><br>
+            
+            <input type="checkbox"
+            name="services"
+            value="Software Development">
+              <label >Software Development</label><br>
+           
+            
+            <input type="checkbox"
+            name="services"
+            value="Web Disign">
+            <label >Web Design</label><br>
+            </div>
+
+            <button type="submit"
+            class="submit">Submit
+        </button>
+        <button type="reset" class="reset">Reset</button> 
+        <footer class="footer">
+            <p>SPS&copy;2026 Customer Feedback System.All Right Reserved</p>
+        </footer>
+        </form>
+    </div>
+
+</script>
+</body>
+</html>
